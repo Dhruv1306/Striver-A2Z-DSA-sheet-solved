@@ -13,4 +13,11 @@
    | Memoization is like while solving a puzzle if we start from the starting point and explore all the paths to the finishing line. | Tabulation is like solving that puzzle but this time we start from the finishing line and explore all the paths up to the starting point. |
    | Means, `top to down` approach                                                                                               | Means, `bottom-up` approach                                                                                                            |
    | `DP array (storage) + Recursion`                                                                                              | `DP array (storage) + Iterations / loops`                                                                                               |
-3.
+3. Sliding Window :
+
+   - [www.youtube.com/watch?v=tk38CTSAYsg](https://www.youtube.com/watch?v=tk38CTSAYsg)
+   - [leetcode.com/explore/interview/card/leetcodes-interview-crash-course-data-structures-and-algorithms/703/arraystrings/4502](https://leetcode.com/explore/interview/card/leetcodes-interview-crash-course-data-structures-and-algorithms/703/arraystrings/4502/)
+4. Prefix Sum:
+
+   - [w](https://www.youtube.com/watch?v=tk38CTSAYsg)[ww.youtube.com/watch?v=yuws7YK0Yng](https://www.youtube.com/watch?v=yuws7YK0Yng)
+5.
