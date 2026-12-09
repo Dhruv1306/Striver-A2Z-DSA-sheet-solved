@@ -1,6 +1,6 @@
 // Date: 08.12.2026    
 
-// Question: https://takeuforward.org/practice/dsa/count-all-digits-of-a-number
+// Question: https://leetcode.com/problems/single-number/description/
 
 // 1. HashMap : TC: O(n)    SC: O(n)
 // 2. XOR     : TC: O(n)    SC: O(1)
